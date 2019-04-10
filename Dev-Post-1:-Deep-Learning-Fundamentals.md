@@ -4,5 +4,3 @@ My first commit setup my working directory along with code for the fundamentals;
 # Where Are We Headed
 The next task to tackle is one of representing computational graphs. This is arguably the most important step of this project as computational graphs allow the backpropagation algorithm to be computed in an interpretable way.
 My current idea is to be able to construct fundamental nodes, such as addition and multiplication nodes, and construct more complex, abstract nodes like a feed forward node in order to accommodate for arbitrary architectures.
-
-The implementation of the overall network will also tie deeply into how I want to perform the forward and backward passes through this graph. I'm looking to give the user the ability to enable pre-determined default behavior; but I would also like to create an expandable framework that would allow for a transformer to be implemented. In order for this to happen, I would need to allow the user access to the hidden states of each layer, as well as control the input to each layer if the user chooses to forgo the default behavior. 
