@@ -1,4 +1,4 @@
-# What Was Committed
+# What Was Pushed
 My first commit setup my working directory along with code for the fundamentals; specifically, operations relating to linear algebra and statistics. The methods I have implemented are not meant to be the most efficient but ones that make sense in the theory that someone would learn from an introductory linear algebra course or in a high school course. For example, my matrix multiplication method runs in the regular cubic time where the current fastest algorithm runs in sub-cubic time. At the same time, the implementation of the method aligns strongly with theory; which is that pairwise dot products are computed from the row vectors of the left matrix with the column vectors of the transpose of the right matrix.
 
 # Where Are We Headed
